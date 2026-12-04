@@ -638,7 +638,7 @@
   });
 
 
-const whatsappLink = "https://wa.me/+12194186373?text=NECESITO%20AYUDA";
+const whatsappLink = "https://wa.me/+14243551193?text=NECESITO%20AYUDA";
   const whatsappBanner = document.getElementById("whatsapp-container");
   if (whatsappBanner) {
     whatsappBanner.addEventListener("click", function() {
@@ -655,7 +655,7 @@ var name = document.getElementById("name");
       var f = name.value.trim();
       var e = message.value.trim();
       var text = encodeURIComponent("Hola " + f + "! " + e);
-      var h = "https://api.whatsapp.com/send?phone=17864712501&text=" + text;
+      var h = "https://api.whatsapp.com/send?phone=14243551193&text=" + text;
       window.open(h, "_blank");
     });
   }
